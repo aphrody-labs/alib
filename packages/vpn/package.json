@@ -1,0 +1,10 @@
+{
+  "name": "@aphrody/vpn",
+  "version": "2026.11.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "description": "Reusable non-UI VPN library for Aphrody Labs: Mullvad gotatun + udp-over-tcp + DNS blocklists + Cloudflare One tunnel/Access config loader."
+}
