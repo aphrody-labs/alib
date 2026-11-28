@@ -1,7 +1,7 @@
 // GitHub repos → crawl store pages: every Markdown file of each repo (README, CHANGELOG, docs, SKILL.md…), so that
 // `crawl plugin`'s exporter turns them into a site plugin like any crawled site.
 import { $ } from "bun";
-import type { Store } from "../../browser-crawl/src/store.ts";
+import type { Store } from "../../agent/src/crawl/store.ts";
 import { GITHUB, REPOS } from "./sources.ts";
 
 const MAX_FILES = 400;

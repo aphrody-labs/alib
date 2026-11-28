@@ -52,8 +52,8 @@ async function run<T>(
     stdout: "pipe",
     stderr: "pipe",
   });
-  const out = (await p.stdout.text()).trim();
-  const r = JSON.parse(out.split("\n").at(-1) || `{"error":${JSON.stringify(await p.stderr.text())}}`);
+  const out = (await new Response(p.stdout).text()).trim();
+  const r = JSON.parse(out.split("\n").at(-1) || `{"error":${JSON.stringify(await new Response(p.stderr).text())}}`);
   if (r && typeof r === "object" && "error" in r && Object.keys(r).length === 1)
     throw new Error(`agentkit-ide ${op}: ${r.error}`);
   return r as T;

@@ -2,7 +2,7 @@
   "name": "@aphrody/ingest",
   "private": true,
   "type": "module",
-  "description": "gitingest and graphify in Bun: repo → prompt-ready digest or knowledge graph. The digest CLI matches gitingest 0.3.1; the graph (graphify-out/graph.json) comes with a query CLI and MCP tools.",
+  "description": "gitingest and graphify in Bun: repo \u2192 prompt-ready digest or knowledge graph. The digest CLI matches gitingest 0.3.1; the graph (graphify-out/graph.json) comes with a query CLI and MCP tools.",
   "bin": {
     "gitingest": "./src/cli.ts",
     "graphify": "./src/graph/cli.ts",
@@ -27,7 +27,8 @@
     "@ast-grep/lang-python": "0.0.6",
     "@ast-grep/lang-ruby": "0.0.7",
     "@ast-grep/lang-rust": "0.0.7",
-    "@ast-grep/napi": "catalog:"
+    "@ast-grep/napi": "catalog:",
+    "@aphrody/core": "workspace:*"
   },
   "devDependencies": {
     "@types/bun": "catalog:",

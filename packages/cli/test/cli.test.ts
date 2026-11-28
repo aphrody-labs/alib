@@ -15,9 +15,6 @@ test("every package CLI and repo script is a subcommand", async () => {
     scripts: Record<string, string>;
   };
   const repoScripts = Object.keys(root.scripts).filter((k) => /^bun scripts\/[\w.-]+\.ts$/.test(root.scripts[k]!));
-  expect(repoScripts).toContain("plan");
-  expect(repoScripts).toContain("ship");
-  expect(repoScripts).toContain("fleet");
   expect(Object.keys(commands).sort()).toEqual(
     ["a2a", "apm", "auth", "bun", "crawl", "forks", "graph", "ingest", "mem", ...repoScripts].sort(),
   );

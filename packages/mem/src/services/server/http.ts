@@ -442,7 +442,7 @@ export class Response extends EventEmitter {
     if (this.delivered) return;
     this.delivered = true;
     this.deliver(
-      new globalThis.Response(body, {
+      new globalThis.Response(body as BodyInit | null, {
         status: this.statusCode,
         statusText: this.statusMessage || undefined,
         headers: this.buildHeaders(false),

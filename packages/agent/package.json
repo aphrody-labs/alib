@@ -86,7 +86,8 @@
     "./mcp-tools.json": "./mcp-tools.json"
   },
   "dependencies": {
-    "zod": "catalog:"
+    "zod": "catalog:",
+    "@aphrody/core": "workspace:*"
   },
   "peerDependencies": {
     "eve": ">=0.84.0",

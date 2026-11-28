@@ -12,7 +12,13 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@ast-grep/napi": "catalog:"
+    "@ast-grep/napi": "catalog:",
+    "@aphrody/core": "workspace:*",
+    "@aphrody/agent": "workspace:*",
+    "@aphrody/claude": "workspace:*",
+    "@aphrody/ingest": "workspace:*",
+    "@aphrody/bun": "workspace:*",
+    "@aphrody/a2a": "workspace:*"
   },
   "devDependencies": {
     "@types/bun": "catalog:",

@@ -5,10 +5,10 @@
 import { $ } from "bun";
 import { availableParallelism } from "node:os";
 import { join } from "node:path";
-import { settings } from "../../browser-crawl/src/config.ts";
-import { crawl } from "../../browser-crawl/src/crawl.ts";
-import { plugin } from "../../browser-crawl/src/plugin.ts";
-import { Store } from "../../browser-crawl/src/store.ts";
+import { settings } from "../../agent/src/crawl/config.ts";
+import { crawl } from "../../agent/src/crawl/crawl.ts";
+import { plugin } from "../../agent/src/crawl/plugin.ts";
+import { Store } from "../../agent/src/crawl/store.ts";
 import { logger } from "../../core/src/index.ts";
 import { ingest } from "./github.ts";
 import { CRAWLS, GITHUB, SITES } from "./sources.ts";

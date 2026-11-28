@@ -59,7 +59,7 @@ async function binary(tree: Tree) {
     const outfile = join(dir, "bun-plugin");
     await Bun.build({
       entrypoints: [join(PKG, "src/bin.ts")],
-      compile: { outfile, aot: true, trim: true },
+      compile: { outfile, aot: true, trim: true } as Bun.CompileBuildOptions & { aot: boolean },
       minify: true,
       throw: true,
     });

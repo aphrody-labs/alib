@@ -21,7 +21,7 @@ export async function run(
     stderr: "pipe",
     timeout: opts.timeoutMs ?? 60_000,
   });
-  const [out, err, code] = await Promise.all([p.stdout.text(), p.stderr.text(), p.exited]);
+  const [out, err, code] = await Promise.all([new Response(p.stdout).text(), new Response(p.stderr).text(), p.exited]);
   if (code !== 0) throw new Error(`agent browser ${args[0]}: ${(err || out).trim() || `exit ${code}`}`);
   return out.trim() ? JSON.parse(out) : null;
 }

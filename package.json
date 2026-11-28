@@ -7,13 +7,41 @@
   "workspaces": {
     "packages": [
       "packages/*"
-    ]
+    ],
+    "catalog": {
+      "@ai-sdk/react": "4.0.189",
+      "@ast-grep/napi": "0.51.3",
+      "@types/bun": "1.4.5",
+      "@types/node": "26.6.11",
+      "@types/react": "19.3.3",
+      "@types/react-dom": "19.3.0",
+      "ai": "7.0.184",
+      "eve": "1.5.0",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "tree-sitter-cli": "0.27.2",
+      "typescript": "7.0.2",
+      "zod": "4.6.7"
+    },
+    "catalogs": {
+      "ui": {
+        "class-variance-authority": "0.7.1",
+        "cmdk": "1.1.1",
+        "lucide-react": "1.83.0",
+        "radix-ui": "1.8.1",
+        "shadcn": "4.23.1",
+        "tailwindcss": "4.3.5",
+        "tw-animate-css": "latest"
+      }
+    }
   },
   "devDependencies": {
     "@types/bun": "latest",
     "typescript": "7.0.2"
   },
   "scripts": {
-    "check": "cargo clippy --workspace --all-targets --no-deps -- -D warnings && cargo test --workspace && cargo build -p alib_abi && bun check --no-script -p ./tsconfig.json && bun test ./test"
+    "check": "cargo clippy --workspace --all-targets --no-deps -- -D warnings && cargo test --workspace && cargo build -p alib_abi && bun check --no-script -p ./tsconfig.json && bun test ./test && bun run check:types && bun run check:tests",
+    "check:types": "bun check --no-script -p packages/a2a/tsconfig.json && bun check --no-script -p packages/agent/tsconfig.json && bun check --no-script -p packages/apm/tsconfig.json && bun check --no-script -p packages/auth/tsconfig.json && bun check --no-script -p packages/bun/tsconfig.json && bun check --no-script -p packages/claude/tsconfig.json && bun check --no-script -p packages/cli/tsconfig.json && bun check --no-script -p packages/core/tsconfig.json && bun check --no-script -p packages/forks/tsconfig.json && bun check --no-script -p packages/goal/tsconfig.json && bun check --no-script -p packages/ingest/tsconfig.json && bun check --no-script -p packages/mcp/tsconfig.json && bun check --no-script -p packages/mem/tsconfig.json && bun check --no-script -p packages/plugin/tsconfig.json",
+    "check:tests": "bun --cwd packages/a2a test && bun --cwd packages/agent test && bun --cwd packages/apm test && bun --cwd packages/auth test && bun --cwd packages/bun test && bun --cwd packages/claude test && bun --cwd packages/cli test && bun --cwd packages/core test && bun --cwd packages/forks test && bun --cwd packages/goal test && bun --cwd packages/ingest test && bun --cwd packages/mcp test && bun --cwd packages/mem test"
   }
 }

@@ -17,7 +17,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@ast-grep/napi": "catalog:"
+    "@ast-grep/napi": "catalog:",
+    "@aphrody/core": "workspace:*"
   },
   "devDependencies": {
     "@types/bun": "catalog:",

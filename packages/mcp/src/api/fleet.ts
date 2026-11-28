@@ -12,7 +12,7 @@ export async function exec(
     stderr: "pipe",
     timeout: timeoutMs,
   });
-  const [stdout, stderr, code] = await Promise.all([p.stdout.text(), p.stderr.text(), p.exited]);
+  const [stdout, stderr, code] = await Promise.all([new Response(p.stdout).text(), new Response(p.stderr).text(), p.exited]);
   return { stdout, stderr, code };
 }
 

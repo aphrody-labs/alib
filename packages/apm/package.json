@@ -1,0 +1,11 @@
+{
+  "name": "@aphrody/apm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "apm: agent primitives (skills, agents, prompts, commands, hooks) discovery and Claude plugin packing.",
+  "license": "Apache-2.0",
+  "dependencies": { "@aphrody/plugin": "workspace:*" },
+  "devDependencies": { "@types/bun": "catalog:", "typescript": "catalog:" },
+  "scripts": { "test": "bun test ./test" }
+}

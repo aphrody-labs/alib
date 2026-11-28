@@ -23,7 +23,7 @@ async function agentBrowser(engine: Engine, args: string[], timeoutMs: number) {
     timeout: timeoutMs,
     env: { ...Bun.env, AGENT_BROWSER_ENGINE: engine },
   });
-  const [out, err, code] = await Promise.all([p.stdout.text(), p.stderr.text(), p.exited]);
+  const [out, err, code] = await Promise.all([new Response(p.stdout).text(), new Response(p.stderr).text(), p.exited]);
   if (code !== 0) throw new Error(`agent browser ${args[0]}: ${err.trim() || out.trim() || `exit ${code}`}`);
   return JSON.parse(out) as { success?: boolean; data?: any; error?: string };
 }

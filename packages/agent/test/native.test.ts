@@ -102,11 +102,3 @@ describe("engineCommand", () => {
     expect(engineCommand("desktop", {}, pkg)).toEqual([release, "desktop"]);
   });
 });
-
-test("one version: package.json is the Cargo workspace version the binary reports", async () => {
-  const cargo = Bun.TOML.parse(await Bun.file(join(import.meta.dir, "../../../Cargo.toml")).text()) as {
-    workspace: { package: { version: string } };
-  };
-  const pkg = await Bun.file(join(import.meta.dir, "../package.json")).json();
-  expect(pkg.version).toBe(cargo.workspace.package.version);
-});

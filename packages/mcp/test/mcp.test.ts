@@ -117,10 +117,10 @@ test("stdio: initialize, tools/list, tools/call search and execute", async () =>
   });
   send({ jsonrpc: "2.0", id: 5, method: "nope" });
   await p.stdin.end();
-  const lines = (await p.stdout.text())
+  const lines = (await new Response(p.stdout).text())
     .trim()
     .split("\n")
-    .map((l) => JSON.parse(l));
+    .map((l: string) => JSON.parse(l));
   const byId = Object.fromEntries(lines.map((l) => [l.id, l]));
   expect(byId[1].result.serverInfo.name).toBe("agentkit");
   expect(byId[2].result.tools.map((t: any) => t.name)).toEqual(["search", "execute"]);
