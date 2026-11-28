@@ -12,5 +12,5 @@
       "@aphrody/alib": ["./packages/alib/src/index.ts"]
     }
   },
-  "include": ["packages/*/src/**/*.ts", "test/**/*.ts"]
+  "include": ["packages/alib/src/**/*.ts", "test/**/*.ts"]
 }
