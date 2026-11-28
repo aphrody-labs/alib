@@ -115,7 +115,10 @@ pub fn rendezvous_pick(key: &[u8], node_count: u32, seed: u64) -> u32 {
     let mut best_idx = 0u32;
     let mut best_score = 0u64;
     for idx in 0..node_count {
-        let score = wyhash64(key, seed.wrapping_add(u64::from(idx).wrapping_mul(0x9e37_79b9_7f4a_7c15)));
+        let score = wyhash64(
+            key,
+            seed.wrapping_add(u64::from(idx).wrapping_mul(0x9e37_79b9_7f4a_7c15)),
+        );
         if idx == 0 || score > best_score {
             best_score = score;
             best_idx = idx;
@@ -172,8 +175,8 @@ impl<T> Arena<T> {
 
     #[must_use]
     pub fn get(&self, id: SlotId) -> Option<&T> {
-        let (gen, val) = self.slots.get(id.index as usize)?;
-        if *gen == id.generation {
+        let (slot_gen, val) = self.slots.get(id.index as usize)?;
+        if *slot_gen == id.generation {
             val.as_ref()
         } else {
             None
