@@ -1,0 +1,17 @@
+[package]
+name = "alib_core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Zero-copy non-UI core primitives: Arena/SlotId, Wyhash64, FrameHeader (google/zerocopy 0.8), HRW Rendezvous sharding, TokenBucket, and CircuitBreaker."
+
+[lib]
+path = "src/alib_core.rs"
+
+[dependencies]
+thiserror.workspace = true
+zerocopy.workspace = true
+
+[lints]
+workspace = true

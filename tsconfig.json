@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmit": true,
+    "types": ["bun"],
+    "paths": {
+      "@aphrody/alib": ["./packages/alib/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/src/**/*.ts", "test/**/*.ts"]
+}

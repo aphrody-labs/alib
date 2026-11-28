@@ -1,0 +1,17 @@
+{
+  "name": "alib",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ALIB — Open-source non-UI polyglot zero-copy shared libraries (Rust core + C ABI + Bun FFI).",
+  "workspaces": {
+    "packages": ["packages/alib"]
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "7.0.2"
+  },
+  "scripts": {
+    "check": "cargo clippy --workspace --all-targets --no-deps -- -D warnings && cargo test --workspace && cargo build -p alib_abi && bun check --no-script -p ./tsconfig.json && bun test ./test"
+  }
+}

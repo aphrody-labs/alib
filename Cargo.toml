@@ -1,0 +1,66 @@
+# ALIB — Open-Source Non-UI Polyglot Zero-Copy Shared Foundation (0 UI, 0 JSC, 0 WebKit).
+# Exact oven-sh/bun root layout: crates/ + packages/ + test/ + scripts/ (zero root src/).
+
+[workspace]
+resolver = "3"
+members = [
+    "crates/alib_core",
+    "crates/alib_abi",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+alib_core = { path = "crates/alib_core" }
+libc = "0.2.191"
+thiserror = "2.0.21"
+zerocopy = { version = "0.8.66", default-features = false, features = ["derive"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+unsafe_op_in_unsafe_fn = "deny"
+redundant_imports = "deny"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+undocumented_unsafe_blocks = "deny"
+unwrap_used = "deny"
+panic_in_result_fn = "deny"
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+redundant_clone = "deny"
+unnecessary_to_owned = "deny"
+needless_collect = "deny"
+clone_on_ref_ptr = "deny"
+trivially_copy_pass_by_ref = "deny"
+large_types_passed_by_value = "deny"
+manual_memcpy = "deny"
+inefficient_to_string = "deny"
+manual_string_new = "deny"
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
+debug = false
+overflow-checks = false
+lto = "thin"
+codegen-units = 16
+strip = "debuginfo"
+
+[profile.dist]
+inherits = "release"
+lto = "thin"
+codegen-units = 4
+panic = "abort"
+strip = "symbols"
+
+[profile.compact]
+inherits = "dist"
+opt-level = "z"
