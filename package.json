@@ -3,9 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "ALIB — Open-source non-UI polyglot zero-copy shared libraries (Rust core + C ABI + Bun FFI).",
+  "description": "ALIB \u2014 Open-source non-UI polyglot zero-copy shared libraries (Rust core + C ABI + Bun FFI).",
   "workspaces": {
-    "packages": ["packages/alib"]
+    "packages": [
+      "packages/*"
+    ]
   },
   "devDependencies": {
     "@types/bun": "latest",

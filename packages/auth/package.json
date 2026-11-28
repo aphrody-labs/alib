@@ -1,0 +1,21 @@
+{
+  "name": "@aphrody/auth",
+  "private": true,
+  "type": "module",
+  "description": "agentkit credentials in one pass: env, ~/.config/agentkit/.env, the Windows environment, signed-in CLIs (gh, wrangler), Bun.secrets; status, login, verify.",
+  "bin": {
+    "agentkit-auth": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "auth": "bun src/cli.ts",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

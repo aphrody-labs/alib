@@ -1,0 +1,19 @@
+{
+  "name": "@aphrody/claude",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./sources": "./src/sources.ts"
+  },
+  "description": "Claude and Anthropic knowledge as site plugins (~/.claude/src/sites): platform.claude.com and code.claude.com docs, anthropic.com, anthropics/* repos; the Claude Code brain section and features handoff.",
+  "scripts": {
+    "refresh": "bun src/refresh.ts",
+    "typecheck": "tsc --noEmit",
+    "timers": "bun src/timers.ts",
+    "test": "bun test ./test"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

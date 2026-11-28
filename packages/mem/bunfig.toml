@@ -1,0 +1,5 @@
+[test]
+smol = true
+# Pins the data dir and agentkit's config dir to temp dirs before any module loads: no test touches ~/.claude-mem or
+# ~/.config/agentkit. See tests/preload.ts.
+preload = ["./tests/preload.ts"]

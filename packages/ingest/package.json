@@ -1,0 +1,36 @@
+{
+  "name": "@aphrody/ingest",
+  "private": true,
+  "type": "module",
+  "description": "gitingest and graphify in Bun: repo → prompt-ready digest or knowledge graph. The digest CLI matches gitingest 0.3.1; the graph (graphify-out/graph.json) comes with a query CLI and MCP tools.",
+  "bin": {
+    "gitingest": "./src/cli.ts",
+    "graphify": "./src/graph/cli.ts",
+    "graphify-mcp": "./src/graph/mcp.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./graph": "./src/graph/index.ts",
+    "./graph/tools": "./src/graph/mcp/tools.ts"
+  },
+  "scripts": {
+    "graphify": "bun src/graph/cli.ts",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ast-grep/lang-bash": "0.0.8",
+    "@ast-grep/lang-c": "0.0.6",
+    "@ast-grep/lang-cpp": "0.0.6",
+    "@ast-grep/lang-go": "0.0.6",
+    "@ast-grep/lang-java": "0.0.7",
+    "@ast-grep/lang-python": "0.0.6",
+    "@ast-grep/lang-ruby": "0.0.7",
+    "@ast-grep/lang-rust": "0.0.7",
+    "@ast-grep/napi": "catalog:"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

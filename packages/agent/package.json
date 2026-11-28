@@ -1,0 +1,103 @@
+{
+  "name": "@aphrody/agent",
+  "version": "1.3.1",
+  "private": true,
+  "type": "module",
+  "description": "agent: one CLI over desktop apps (AT-SPI, UIA, macOS AX) and web pages (CDP, BiDi, WebDriver), with the agent-browser and agent-desktop aliases; its dashboard, an eve extension and sandbox helpers, and the site crawler.",
+  "license": "Apache-2.0",
+  "engines": {
+    "bun": ">=1.3.0"
+  },
+  "bin": {
+    "agent": "./bin/agent.ts",
+    "agent-browser": "./bin/agent-browser.ts",
+    "agent-desktop": "./bin/agent-desktop.ts"
+  },
+  "files": [
+    "bin",
+    "src",
+    "eve",
+    "dist",
+    "native",
+    "skill-data",
+    "agent-browser.schema.json",
+    "mcp-tools.json"
+  ],
+  "scripts": {
+    "build": "bun run build:dashboard",
+    "build:dashboard": "bun scripts/dashboard.ts",
+    "build:native": "cargo build --release -p agent",
+    "dev:dashboard": "bun scripts/dashboard.ts --dev",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit -p tsconfig.check.json && tsc --noEmit -p dashboard",
+    "build:eve": "eve extension build",
+    "crawl": "bun src/crawl/cli.ts",
+    "crawl:remote": "bun scripts/crawl-remote.ts"
+  },
+  "keywords": [
+    "agent",
+    "accessibility",
+    "browser",
+    "cdp",
+    "computer-use",
+    "desktop",
+    "automation"
+  ],
+  "devDependencies": {
+    "@ai-sdk/react": "catalog:",
+    "@types/bun": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "ai": "catalog:",
+    "bun-plugin-tailwind": "0.1.2",
+    "class-variance-authority": "catalog:ui",
+    "clsx": "^2.1.1",
+    "cmdk": "catalog:ui",
+    "jotai": "^2.19.0",
+    "lucide-react": "catalog:ui",
+    "radix-ui": "catalog:ui",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-resizable-panels": "^4.7.6",
+    "shadcn": "catalog:ui",
+    "streamdown": "^2.5.0",
+    "tailwind-merge": "^3.5.0",
+    "tailwindcss": "catalog:ui",
+    "tw-animate-css": "catalog:ui",
+    "typescript": "catalog:",
+    "eve": "catalog:",
+    "@types/node": "catalog:"
+  },
+  "eve": {
+    "extension": {
+      "source": "./eve",
+      "dist": "./dist/eve"
+    }
+  },
+  "exports": {
+    ".": "./src/native.ts",
+    "./crawl/config": "./src/crawl/config.ts",
+    "./crawl/crawl": "./src/crawl/crawl.ts",
+    "./crawl/store": "./src/crawl/store.ts",
+    "./eve/sandbox": "./eve/lib/sandbox.ts",
+    "./native": "./src/native.ts",
+    "./sandbox": "./src/sandbox/index.ts",
+    "./sandbox/vercel": "./src/sandbox/vercel.ts",
+    "./mcp-tools.json": "./mcp-tools.json"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  },
+  "peerDependencies": {
+    "eve": ">=0.84.0",
+    "@vercel/sandbox": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "eve": {
+      "optional": true
+    },
+    "@vercel/sandbox": {
+      "optional": true
+    }
+  }
+}

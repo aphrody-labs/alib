@@ -1,0 +1,9 @@
+{
+  "nodes": ["guide", "guide_guide", "readme", "readme_details", "readme_overview"],
+  "edges": [
+    "guide contains guide_guide",
+    "guide references readme",
+    "readme contains readme_overview",
+    "readme_overview contains readme_details"
+  ]
+}

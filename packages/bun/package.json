@@ -1,0 +1,26 @@
+{
+  "name": "@aphrody/bun",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./news/db": "./src/news/db.ts",
+    "./paths": "./src/paths.ts"
+  },
+  "description": "Claude Code plugin `bun`: Bun canary docs, API surface, changelog and news, generated from oven-sh/bun.",
+  "scripts": {
+    "gen": "bun src/gen/index.ts",
+    "sync": "bun src/sync.ts",
+    "ingest": "bun src/news/ingest.ts",
+    "news": "bun src/news/cli.ts",
+    "timers": "bun src/timers.ts",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ast-grep/napi": "catalog:"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

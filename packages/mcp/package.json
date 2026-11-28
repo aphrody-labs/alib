@@ -1,0 +1,21 @@
+{
+  "name": "@aphrody/mcp",
+  "private": true,
+  "type": "module",
+  "description": "agentkit's single MCP server, in code mode: `search` the typed agentkit API, `execute` TypeScript against it.",
+  "bin": {
+    "agentkit-mcp": "./src/server.ts"
+  },
+  "scripts": {
+    "start": "bun src/server.ts",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ast-grep/napi": "catalog:"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

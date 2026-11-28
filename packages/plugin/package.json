@@ -1,0 +1,15 @@
+{
+  "name": "@aphrody/plugin",
+  "private": true,
+  "type": "module",
+  "description": "Generates agentkit's single Claude Code plugin (agentkit/plugin) from every package: bun knowledge, goal loop, site skills, agent-browser, and the code-mode MCP server.",
+  "scripts": {
+    "gen": "bun src/gen.ts",
+    "migrate": "bun src/migrate.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

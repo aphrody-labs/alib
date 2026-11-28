@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    "hashmap",
+    "pkg_fixture",
+    "src_lib",
+    "src_lib_registry",
+    "src_lib_registry_add",
+    "src_lib_registry_count",
+    "src_lib_registry_new",
+    "src_shapes",
+    "src_shapes_area",
+    "src_shapes_area_699e8a",
+    "src_shapes_area_area",
+    "src_shapes_kind",
+    "src_shapes_kind_circle",
+    "src_shapes_kind_square",
+    "src_shapes_square",
+    "src_shapes_square_area"
+  ],
+  "edges": [
+    "src_lib contains src_lib_registry",
+    "src_lib imports_from hashmap",
+    "src_lib_registry method src_lib_registry_add",
+    "src_lib_registry method src_lib_registry_count",
+    "src_lib_registry method src_lib_registry_new",
+    "src_lib_registry references src_shapes_square",
+    "src_lib_registry_add calls src_lib_registry_count",
+    "src_lib_registry_add references src_shapes_square",
+    "src_lib_registry_count calls src_shapes_area_699e8a",
+    "src_shapes contains src_shapes_area",
+    "src_shapes contains src_shapes_area_699e8a",
+    "src_shapes contains src_shapes_kind",
+    "src_shapes contains src_shapes_square",
+    "src_shapes_area method src_shapes_area_area",
+    "src_shapes_kind case_of src_shapes_kind_circle",
+    "src_shapes_kind case_of src_shapes_kind_square",
+    "src_shapes_square implements src_shapes_area",
+    "src_shapes_square method src_shapes_square_area"
+  ]
+}

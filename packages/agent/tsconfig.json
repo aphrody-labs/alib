@@ -1,0 +1,11 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "types": ["bun", "node"]
+  },
+  // `eve extension build` emits declarations from this file with rootDir = this package: it covers eve/ and what
+  // eve imports, nothing outside the package (tsconfig.check.json typechecks the rest)
+  "include": ["eve"]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@aphrody/cli",
+  "private": true,
+  "type": "module",
+  "description": "The agentkit command: one CLI whose subcommands are the package CLIs and the repo scripts.",
+  "bin": {
+    "agentkit": "./src/main.ts"
+  },
+  "exports": {
+    ".": "./src/main.ts"
+  },
+  "scripts": {
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

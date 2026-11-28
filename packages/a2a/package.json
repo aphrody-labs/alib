@@ -1,0 +1,22 @@
+{
+  "name": "@aphrody/a2a",
+  "private": true,
+  "type": "module",
+  "description": "A2A v1 (Agent2Agent) for agentkit in Bun: multi-agent JSON-RPC + SSE server with a durable SQLite task store, agent cards from the plugin's subagents, a client, and the agentkit/* worker extension.",
+  "bin": {
+    "agentkit-a2a": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts"
+  },
+  "scripts": {
+    "serve": "bun src/cli.ts serve",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "description": "Bun-first: redirect npm/yarn/pnpm/npx/node/ts-node/jest/vitest invocations to Bun equivalents",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/bin/bun-plugin",
+            "args": ["hook"],
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

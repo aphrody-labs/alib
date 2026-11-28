@@ -1,0 +1,19 @@
+{
+  "name": "@aphrody/core",
+  "private": true,
+  "type": "module",
+  "description": "Shared core of the agentkit packages: one bun:sqlite store (WAL, user_version migrations), one config loader (~/.config/agentkit/config.toml + env), one logger, one CLI dispatcher.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./store": "./src/store.ts",
+    "./config": "./src/config.ts"
+  },
+  "scripts": {
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

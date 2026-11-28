@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    "json",
+    "pkg_init",
+    "pkg_models",
+    "pkg_models_base",
+    "pkg_models_load",
+    "pkg_models_rationale_1",
+    "pkg_models_rationale_10",
+    "pkg_models_user",
+    "pkg_models_user_display",
+    "pkg_models_user_init",
+    "pkg_models_user_to_json",
+    "pkg_service",
+    "pkg_service_greet",
+    "pkg_service_make",
+    "pkg_service_make_inner"
+  ],
+  "edges": [
+    "pkg_models contains pkg_models_base",
+    "pkg_models contains pkg_models_load",
+    "pkg_models contains pkg_models_user",
+    "pkg_models imports json",
+    "pkg_models_load calls json",
+    "pkg_models_load calls pkg_models_user",
+    "pkg_models_rationale_1 rationale_for pkg_models",
+    "pkg_models_rationale_10 rationale_for pkg_models_user",
+    "pkg_models_user inherits pkg_models_base",
+    "pkg_models_user method pkg_models_user_display",
+    "pkg_models_user method pkg_models_user_init",
+    "pkg_models_user method pkg_models_user_to_json",
+    "pkg_models_user_to_json references pkg_models_user_display",
+    "pkg_service contains pkg_service_greet",
+    "pkg_service contains pkg_service_make",
+    "pkg_service imports pkg_models_load",
+    "pkg_service imports pkg_models_user",
+    "pkg_service imports_from pkg_models",
+    "pkg_service_greet calls pkg_models_load",
+    "pkg_service_make calls pkg_models_user",
+    "pkg_service_make contains pkg_service_make_inner"
+  ]
+}

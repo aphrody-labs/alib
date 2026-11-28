@@ -1,0 +1,21 @@
+{
+  "name": "@aphrody/forks",
+  "private": true,
+  "type": "module",
+  "description": "Central fork sync for aphrody-labs and aphrody-dev: GraphQL inventory cached in bun:sqlite, merge-upstream on every active fork, patch-branch drift, upstream releases, dead-fork candidates, one tracking issue, nightly systemd timer on n1.",
+  "bin": {
+    "forks": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "forks": "bun src/cli.ts",
+    "test": "bun test ./test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}
