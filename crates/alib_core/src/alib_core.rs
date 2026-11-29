@@ -41,29 +41,11 @@ pub enum AlibError {
     ChecksumMismatch,
 }
 
+/// Seeded 64-bit hash, delegated to the single owner `ay::bun_wyhash` (Wyhash final4).
 #[inline]
 #[must_use]
 pub fn wyhash64(data: &[u8], seed: u64) -> u64 {
-    const P0: u64 = 0xa076_1d64_78bd_642f;
-    const P1: u64 = 0xe703_7ed1_a0b4_28db;
-    const P2: u64 = 0x8ebc_6af0_9c88_c6e3;
-    const P3: u64 = 0x5899_65cc_7537_4cc3;
-    #[inline]
-    fn mum(a: u64, b: u64) -> u64 {
-        let r = u128::from(a).wrapping_mul(u128::from(b));
-        (r as u64) ^ ((r >> 64) as u64)
-    }
-    let mut s = seed ^ P0;
-    let (chunks, rem) = data.as_chunks::<8>();
-    for chunk in chunks {
-        s = mum(s ^ u64::from_le_bytes(*chunk), P1);
-    }
-    if !rem.is_empty() {
-        let mut tail = [0u8; 8];
-        tail[..rem.len()].copy_from_slice(rem);
-        s = mum(s ^ u64::from_le_bytes(tail), P2);
-    }
-    mum(s ^ (data.len() as u64), P3)
+    bun_wyhash::hash_with_seed(seed, data)
 }
 
 #[must_use]

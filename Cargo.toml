@@ -16,6 +16,7 @@ license = "MIT OR Apache-2.0"
 
 [workspace.dependencies]
 alib_core = { path = "crates/alib_core" }
+bun_wyhash = { git = "https://github.com/aphrody-labs/ay", package = "bun_wyhash" }
 libc = "0.2.191"
 thiserror = "2.0.21"
 zerocopy = { version = "0.8.66", default-features = false, features = ["derive"] }

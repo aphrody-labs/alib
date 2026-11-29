@@ -10,6 +10,7 @@ description = "Zero-copy non-UI core primitives: Arena/SlotId, Wyhash64, FrameHe
 path = "src/alib_core.rs"
 
 [dependencies]
+bun_wyhash.workspace = true
 thiserror.workspace = true
 zerocopy.workspace = true
 

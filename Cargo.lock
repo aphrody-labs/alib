@@ -14,9 +14,15 @@ dependencies = [
 name = "alib_core"
 version = "0.1.0"
 dependencies = [
+ "bun_wyhash",
  "thiserror",
  "zerocopy",
 ]
+
+[[package]]
+name = "bun_wyhash"
+version = "2026.11.0"
+source = "git+https://github.com/aphrody-labs/ay#2a661addd7ce8e698adaf3b549f1f0d5870201be"
 
 [[package]]
 name = "libc"
