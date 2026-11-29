@@ -1,6 +1,5 @@
 {
   "name": "@aphrody/mcp",
-  "private": true,
   "type": "module",
   "description": "agentkit's single MCP server, in code mode: `search` the typed agentkit API, `execute` TypeScript against it.",
   "bin": {
@@ -23,5 +22,18 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "typescript": "catalog:"
-  }
+  },
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/mcp"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

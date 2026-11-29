@@ -1,6 +1,5 @@
 {
   "name": "@aphrody/a2a",
-  "private": true,
   "type": "module",
   "description": "A2A v1 (Agent2Agent) for agentkit in Bun: multi-agent JSON-RPC + SSE server with a durable SQLite task store, agent cards from the plugin's subagents, a client, and the agentkit/* worker extension.",
   "bin": {
@@ -18,5 +17,18 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "typescript": "catalog:"
-  }
+  },
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/a2a"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

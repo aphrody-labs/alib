@@ -1,6 +1,5 @@
 {
   "name": "@aphrody/core",
-  "private": true,
   "type": "module",
   "description": "Shared core of the agentkit packages: one bun:sqlite store (WAL, user_version migrations), one config loader (~/.config/agentkit/config.toml + env), one logger, one CLI dispatcher.",
   "exports": {
@@ -15,5 +14,18 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "typescript": "catalog:"
-  }
+  },
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/core"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

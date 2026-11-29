@@ -1,7 +1,6 @@
 {
   "name": "@aphrody/mem",
   "version": "16.1.5",
-  "private": true,
   "type": "module",
   "imports": {
     "#/*": "./src/*",
@@ -12,7 +11,8 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/thedotmack/claude-mem.git"
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/mem"
   },
   "engines": {
     "bun": ">=1.4.0"
@@ -70,5 +70,18 @@
     "@types/node": "catalog:",
     "typescript": "catalog:",
     "typescript-compiler-api": "npm:typescript@^6.0.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "skills",
+    "modes"
+  ],
+  "exports": {
+    ".": "./src/client.ts",
+    "./client": "./src/client.ts",
+    "./hooks": "./src/hooks.ts"
   }
 }

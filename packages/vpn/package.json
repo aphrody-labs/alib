@@ -6,5 +6,17 @@
   "exports": {
     ".": "./src/index.ts"
   },
-  "description": "Reusable non-UI VPN library for Aphrody Labs: Mullvad gotatun + udp-over-tcp + DNS blocklists + Cloudflare One tunnel/Access config loader."
+  "description": "Reusable non-UI VPN library for Aphrody Labs: Mullvad gotatun + udp-over-tcp + DNS blocklists + Cloudflare One tunnel/Access config loader.",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/vpn"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

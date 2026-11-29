@@ -1,6 +1,5 @@
 {
   "name": "@aphrody/goal",
-  "private": true,
   "type": "module",
   "description": "Autonomous goal loop for Claude Code: Stop + SessionStart hook and /goal skill.",
   "bin": {
@@ -14,5 +13,22 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "typescript": "catalog:"
+  },
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/goal"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ],
+  "exports": {
+    ".": "./src/hook.ts",
+    "./hook": "./src/hook.ts"
   }
 }

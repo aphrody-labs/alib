@@ -1,6 +1,5 @@
 {
   "name": "@aphrody/claude",
-  "private": true,
   "type": "module",
   "exports": {
     "./sources": "./src/sources.ts"
@@ -19,5 +18,18 @@
   "dependencies": {
     "@aphrody/core": "workspace:*",
     "@aphrody/agent": "workspace:*"
-  }
+  },
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/claude"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

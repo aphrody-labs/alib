@@ -7,5 +7,16 @@
   "types": "./src/index.ts",
   "exports": {
     ".": "./src/index.ts"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/alib"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

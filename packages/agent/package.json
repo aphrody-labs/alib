@@ -1,7 +1,6 @@
 {
   "name": "@aphrody/agent",
   "version": "1.3.1",
-  "private": true,
   "type": "module",
   "description": "agent: one CLI over desktop apps (AT-SPI, UIA, macOS AX) and web pages (CDP, BiDi, WebDriver), with the agent-browser and agent-desktop aliases; its dashboard, an eve extension and sandbox helpers, and the site crawler.",
   "license": "Apache-2.0",
@@ -100,5 +99,13 @@
     "@vercel/sandbox": {
       "optional": true
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/agent"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

@@ -1,6 +1,5 @@
 {
   "name": "@aphrody/cli",
-  "private": true,
   "type": "module",
   "description": "The agentkit command: one CLI whose subcommands are the package CLIs and the repo scripts.",
   "bin": {
@@ -16,5 +15,18 @@
   "devDependencies": {
     "@types/bun": "catalog:",
     "typescript": "catalog:"
-  }
+  },
+  "version": "0.1.0",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aphrody-labs/alib.git",
+    "directory": "packages/cli"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src"
+  ]
 }

@@ -11,6 +11,7 @@
     },
     "packages/a2a": {
       "name": "@aphrody/a2a",
+      "version": "0.1.0",
       "bin": {
         "agentkit-a2a": "./src/cli.ts",
       },
@@ -82,6 +83,7 @@
     },
     "packages/auth": {
       "name": "@aphrody/auth",
+      "version": "0.1.0",
       "bin": {
         "agentkit-auth": "./src/cli.ts",
       },
@@ -92,6 +94,7 @@
     },
     "packages/bun": {
       "name": "@aphrody/bun",
+      "version": "0.1.0",
       "dependencies": {
         "@aphrody/core": "workspace:*",
         "@ast-grep/napi": "catalog:",
@@ -103,6 +106,7 @@
     },
     "packages/claude": {
       "name": "@aphrody/claude",
+      "version": "0.1.0",
       "dependencies": {
         "@aphrody/agent": "workspace:*",
         "@aphrody/core": "workspace:*",
@@ -114,6 +118,7 @@
     },
     "packages/cli": {
       "name": "@aphrody/cli",
+      "version": "0.1.0",
       "bin": {
         "agentkit": "./src/main.ts",
       },
@@ -124,6 +129,7 @@
     },
     "packages/core": {
       "name": "@aphrody/core",
+      "version": "0.1.0",
       "devDependencies": {
         "@types/bun": "catalog:",
         "typescript": "catalog:",
@@ -131,6 +137,7 @@
     },
     "packages/forks": {
       "name": "@aphrody/forks",
+      "version": "0.1.0",
       "bin": {
         "forks": "./src/cli.ts",
       },
@@ -141,6 +148,7 @@
     },
     "packages/goal": {
       "name": "@aphrody/goal",
+      "version": "0.1.0",
       "bin": {
         "goal-hook": "./src/hook.ts",
       },
@@ -151,6 +159,7 @@
     },
     "packages/ingest": {
       "name": "@aphrody/ingest",
+      "version": "0.1.0",
       "bin": {
         "gitingest": "./src/cli.ts",
         "graphify": "./src/graph/cli.ts",
@@ -175,6 +184,7 @@
     },
     "packages/mcp": {
       "name": "@aphrody/mcp",
+      "version": "0.1.0",
       "bin": {
         "agentkit-mcp": "./src/server.ts",
       },
@@ -236,6 +246,7 @@
     },
     "packages/plugin": {
       "name": "@aphrody/plugin",
+      "version": "0.1.0",
       "dependencies": {
         "@aphrody/core": "workspace:*",
       },
