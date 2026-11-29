@@ -66,10 +66,6 @@
         "eve",
       ],
     },
-    "packages/alib": {
-      "name": "@aphrody/alib",
-      "version": "0.1.0",
-    },
     "packages/apm": {
       "name": "@aphrody/apm",
       "version": "0.1.0",
@@ -332,8 +328,6 @@
     "@aphrody/a2a": ["@aphrody/a2a@workspace:packages/a2a"],
 
     "@aphrody/agent": ["@aphrody/agent@workspace:packages/agent"],
-
-    "@aphrody/alib": ["@aphrody/alib@workspace:packages/alib"],
 
     "@aphrody/apm": ["@aphrody/apm@workspace:packages/apm"],
 

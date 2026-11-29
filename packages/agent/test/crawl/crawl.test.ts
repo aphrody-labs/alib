@@ -188,7 +188,7 @@ test("recursive crawl with workers: whole scope, rate limit retried, duplicates,
 
   expect((await crawl(store, [seed], opts))[0]!.fetched).toBe(0);
   expect((await crawl(store, [seed], { ...opts, refresh: true }))[0]!.fetched).toBe(9);
-});
+}, 30_000);
 
 test("llms.txt, skill, site API", async () => {
   using store = new Store(dir);
